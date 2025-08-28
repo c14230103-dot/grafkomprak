@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script src="main.js"></script>
+    <script src="libs.js"></script>
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(to bottom, #1a1a2e, #16213e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        canvas {
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .controls {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 8px;
+            max-width: 600px;
+        }
+        h1 {
+            margin-top: 0;
+        }
+        .instructions {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive WebGL Cube</h1>
+        <canvas id="mycanvas"></canvas>
+        <div class="controls">
+            <p><strong>Controls:</strong></p>
+            <p>Mouse: Click and drag to rotate</p>
+            <p>WASD: Rotate cube</p>
+            <p>Q/E: Zoom in/out</p>
+            <p>Mouse Wheel: Zoom in/out</p>
+            <p>Click: Change cube color</p>
+        </div>
+    </div>
+</html>
